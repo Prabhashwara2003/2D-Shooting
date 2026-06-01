@@ -1,0 +1,111 @@
+# =================
+# Unity generated
+# =================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Cc]rashReportLogs*
+[Cc]rashReport*
+sysinfo.txt
+
+# =================
+# Visual Studio / Rider / VS Code
+# =================
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pidb.meta
+*.appdata
+*.dll
+*.dll.meta
+*.pdb
+*.mdb
+*.opendb
+*.tmp
+*.userosscache
+*.sln.docstates
+*.VC.db
+[Mm]ono[Ss]crap/
+[Ee]xported[Oo]bj/
+
+# =================
+# OS
+# =================
+[Dd]esktop.ini
+[Tt]humbs.db
+ehthumbs.db
+*.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+*.swp
+*.swo
+*~
+
+# =================
+# JetBrains Rider
+# =================
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# =================
+# Gradle (Android)
+# =================
+gradle/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# =================
+# NDK / Android
+# =================
+*.so
+*.class
+gen/
+
+# =================
+# Xcode / iOS / macOS
+# =================
+*.xcodeproj/
+*.xcworkspace/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.app
+
+# =================
+# Cache and temp files
+# =================
+*.orig
+*.log
+*.bak
+*.backup
+*.lock
+*.temp
+
+# =================
+# Roslyn analysis
+# =================
+[Aa]nalyzer[Rr]eleases/
+*.received.txt
